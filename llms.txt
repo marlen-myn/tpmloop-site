@@ -9,7 +9,7 @@ Key facts:
 - Areas covered: program execution, risk management, dependency management, technical depth (including system design), stakeholder management and influence, ambiguity and conflict, prioritization and tradeoffs, metrics and operational excellence.
 - Question types: behavioral stories, scenarios, program and system design, technical concepts.
 - Levels: Mid-level, Senior and Staff+.
-- Interview styles: Amazon, Google, Meta and Microsoft. TPMLoop is independent and not affiliated with these companies; its questions are not taken from them.
+- Interview styles: Amazon, Google, Meta and Microsoft. Every question is tagged with a style, so users can practice for the company they target or mix all styles.
 - Each question has a scoring guide (strong, acceptable and weak answers), follow-up questions, 2 to 5 hints and guidance on how to approach that type of question.
 - Practice plans run 7 to 60 days, or count down to an interview date, with mock rounds. Each day is a round of 3 questions.
 - Price: free to try (3 questions and 3 tips in every area, plus a daily question and tip). One purchase of TPMLoop Basic unlocks everything. No subscription.
