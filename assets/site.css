@@ -66,6 +66,7 @@ footer {
 }
 
 footer a { color: var(--muted); margin-right: 16px; }
+footer .legal { font-size: 13px; line-height: 1.5; margin: 14px 0 0; max-width: 720px; }
 
 /* Landing page */
 
