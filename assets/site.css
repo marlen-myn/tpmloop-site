@@ -203,6 +203,16 @@ footer .legal { font-size: 13px; line-height: 1.5; margin: 14px 0 0; max-width: 
 .areas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .areas span { background: var(--card); border-radius: 999px; padding: 6px 14px; font-size: 15px; }
 
+.soon { margin: 0 0 96px; text-align: center; }
+.soon h2 { font-size: 34px; line-height: 1.15; letter-spacing: -0.01em; margin: 0 auto 14px; max-width: 640px; }
+.soon .intro { color: var(--muted); margin: 0 auto 32px; max-width: 600px; }
+.soon-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; text-align: left; }
+.soon-card { position: relative; background: var(--card); border-radius: 20px; padding: 24px; overflow: hidden; }
+.soon-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--gradient); }
+.soon-card h3 { font-size: 18px; margin: 4px 0 8px; }
+.soon-card p { color: var(--muted); margin: 0; font-size: 16px; }
+.soon .fine { color: var(--muted); font-size: 15px; margin: 24px auto 0; max-width: 600px; }
+
 .faq { max-width: 760px; margin: 0 auto 88px; }
 .faq h2 { font-size: 34px; line-height: 1.15; margin: 0 0 20px; }
 .faq details { border-bottom: 1px solid var(--line); padding: 16px 0; }
@@ -231,7 +241,8 @@ footer .legal { font-size: 13px; line-height: 1.5; margin: 14px 0 0; max-width: 
   .hero .lead { margin-left: auto; margin-right: auto; }
   .cta { justify-content: center; }
   .hero h1 { font-size: 38px; }
-  .feature h2, .closing h2, .faq h2 { font-size: 28px; }
+  .feature h2, .closing h2, .faq h2, .soon h2 { font-size: 28px; }
+  .soon-grid { grid-template-columns: 1fr; }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .crafted { grid-template-columns: 1fr; padding: 24px; }
   .nav .links { display: none; }
