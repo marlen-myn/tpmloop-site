@@ -13,7 +13,7 @@ Key facts:
 - Each question has a scoring guide (strong, acceptable and weak answers), follow-up questions, 2 to 5 hints and guidance on how to approach that type of question.
 - Practice plans run 7 to 60 days, or count down to an interview date, with mock rounds. Each day is a round of 3 questions.
 - Price: free to try (3 questions and 3 tips in every area, plus a daily question and tip). TPMLoop Basic unlocks everything for a one-time USD 4.99 (local equivalent elsewhere). No subscription.
-- Coming later (planned, not yet available): optional AI features sold separately, including voice mock interviews with feedback against the scoring guide, STAR story suggestions and CV bullet rewriting. User text leaves the device only if the user chooses to use them.
+- Coming soon (planned, not yet available): optional AI features sold separately, including voice mock interviews with feedback against the scoring guide, STAR story suggestions and CV bullet rewriting. User text leaves the device only if the user chooses to use them.
 - Privacy: no account, no analytics or tracking; all data stays on the device and the app works offline.
 
 ## Pages
