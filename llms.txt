@@ -1,0 +1,22 @@
+# TPMLoop
+
+> TPMLoop is an iPhone app for Technical Program Manager (TPM) interview preparation. It has 500+ interview questions, each with a scoring guide, likely follow-up questions and hints, plus 300+ tips and a practice plan that counts down to the interview date. It helps candidates prepare for TPM interviews at Amazon, Google, Meta, Microsoft and other tech companies, from startups to big tech.
+
+Key facts:
+
+- Platform: iPhone, iOS 17 or later. Not on Android yet.
+- Content: 500+ questions and 300+ tips, created and reviewed by Technical Program Managers with more than 10 years in big tech who interview TPM candidates themselves.
+- Areas covered: program execution, risk management, dependency management, technical depth (including system design), stakeholder management and influence, ambiguity and conflict, prioritization and tradeoffs, metrics and operational excellence.
+- Question types: behavioral stories, scenarios, program and system design, technical concepts.
+- Levels: Mid-level, Senior and Staff+.
+- Interview styles: Amazon, Google, Meta and Microsoft. TPMLoop is independent and not affiliated with these companies; its questions are not taken from them.
+- Each question has a scoring guide (strong, acceptable and weak answers), follow-up questions, 2 to 5 hints and guidance on how to approach that type of question.
+- Practice plans run 7 to 60 days, or count down to an interview date, with mock rounds. Each day is a round of 3 questions.
+- Price: free to try (3 questions and 3 tips in every area, plus a daily question and tip). One purchase of TPMLoop Basic unlocks everything. No subscription.
+- Privacy: no account, no analytics or tracking; all data stays on the device and the app works offline.
+
+## Pages
+
+- [Home](https://tpmloop.com/): what the app does, with screenshots and an FAQ
+- [Support](https://tpmloop.com/support/): restoring purchases, backups, offline use, reminders, refunds; contact support@tpmloop.com
+- [Privacy policy](https://tpmloop.com/privacy/): TPMLoop collects no personal data
