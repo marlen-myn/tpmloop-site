@@ -21,3 +21,4 @@ Key facts:
 - [Home](https://tpmloop.com/): what the app does, with screenshots and an FAQ
 - [Support](https://tpmloop.com/support/): restoring purchases, backups, offline use, reminders, refunds; contact support@tpmloop.com
 - [Privacy policy](https://tpmloop.com/privacy/): TPMLoop collects no personal data
+- [Instagram](https://www.instagram.com/tpmloop/): TPMLoop on Instagram
