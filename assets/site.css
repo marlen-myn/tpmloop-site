@@ -114,14 +114,15 @@ footer .legal { font-size: 13px; line-height: 1.5; margin: 14px 0 0; max-width: 
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
 .cta .note { color: var(--muted); font-size: 15px; }
 
-.badge {
+/* Apple's official "Download on the App Store" badge, unaltered, at least 40px tall. */
+.store-badge {
   display: inline-block;
-  padding: 13px 24px;
-  border-radius: 14px;
-  background: var(--gradient);
-  color: #fff;
-  font-weight: 600;
-  text-decoration: none;
+  line-height: 0;
+}
+.store-badge img {
+  display: block;
+  height: 48px;
+  width: auto;
 }
 
 .phone {

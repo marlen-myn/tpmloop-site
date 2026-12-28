@@ -5,6 +5,7 @@
 Key facts:
 
 - Platform: iPhone, iOS 17 or later. Not on Android yet.
+- Get it: on the App Store at https://apps.apple.com/app/id6851380680
 - Content: 500+ questions and 300+ tips, created and reviewed by Technical Program Managers with more than 10 years in big tech who interview TPM candidates themselves.
 - Areas covered: program execution, risk management, dependency management, technical depth (including system design), stakeholder management and influence, ambiguity and conflict, prioritization and tradeoffs, metrics and operational excellence.
 - Question types: behavioral stories, scenarios, program and system design, technical concepts.
@@ -18,6 +19,7 @@ Key facts:
 
 ## Pages
 
+- [App Store](https://apps.apple.com/app/id6851380680): download TPMLoop
 - [Home](https://tpmloop.com/): what the app does, with screenshots and an FAQ
 - [Support](https://tpmloop.com/support/): restoring purchases, backups, offline use, reminders, refunds; contact support@tpmloop.com
 - [Privacy policy](https://tpmloop.com/privacy/): TPMLoop collects no personal data
